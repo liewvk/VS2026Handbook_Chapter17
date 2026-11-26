@@ -1,0 +1,21 @@
+
+@VS2026Handbook_Chapter17_HostAddress = http://localhost:5133
+
+### Get all products
+GET {{VS2026Handbook_Chapter17_HostAddress}}/products
+Accept: application/json
+
+### Get product with ID 1
+GET {{VS2026Handbook_Chapter17_HostAddress}}/products/1
+Accept: application/json
+
+### Add a new product
+POST {{VS2026Handbook_Chapter17_HostAddress}}/products
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "Notebook",
+  "price": 12.50
+}
+
